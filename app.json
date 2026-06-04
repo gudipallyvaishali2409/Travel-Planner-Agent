@@ -1,0 +1,22 @@
+{
+  "name": "Travel Planner Agent",
+  "description": "An Agentic AI-powered travel planning assistant built using IBM Granite and IBM watsonx Orchestrate.",
+  "version": "1.0.0",
+  "author": "Gudipally Vaishali",
+  "keywords": [
+    "Travel Planner",
+    "Agentic AI",
+    "IBM Granite",
+    "IBM Watsonx",
+    "Tourism",
+    "Travel Assistant"
+  ],
+  "technologies": [
+    "IBM Granite",
+    "IBM watsonx Orchestrate",
+    "IBM Cloud",
+    "HTML",
+    "CSS",
+    "JavaScript"
+  ]
+}
