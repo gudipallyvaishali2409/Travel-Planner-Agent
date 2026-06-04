@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Travel Planner Agent</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, sans-serif;
+}
+
+body{
+    background: linear-gradient(135deg,#4facfe,#00f2fe);
+    min-height:100vh;
+}
+
+.header{
+    text-align:center;
+    color:white;
+    padding:50px 20px;
+}
+
+.header h1{
+    font-size:3rem;
+    margin-bottom:10px;
+}
+
+.header p{
+    font-size:1.2rem;
+}
+
+.features{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:20px;
+    padding:20px;
+}
+
+.card{
+    background:white;
+    width:260px;
+    padding:20px;
+    border-radius:15px;
+    box-shadow:0 4px 10px rgba(0,0,0,0.15);
+    text-align:center;
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-5px);
+}
+
+.card h3{
+    color:#0077ff;
+    margin-bottom:10px;
+}
+
+.chat-container{
+    width:90%;
+    max-width:1200px;
+    margin:30px auto;
+    background:white;
+    border-radius:20px;
+    padding:20px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.2);
+}
+
+.footer{
+    text-align:center;
+    color:white;
+    padding:20px;
+    font-size:14px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="header">
+    <h1>🌍 Travel Planner Agent</h1>
+    <p>Plan smarter, travel better with AI-powered recommendations.</p>
+</div>
+
+<div class="features">
+
+    <div class="card">
+        <h3>✈ Smart Planning</h3>
+        <p>Generate personalized travel itineraries instantly.</p>
+    </div>
+
+    <div class="card">
+        <h3>💰 Budget Optimizer</h3>
+        <p>Find the best travel options within your budget.</p>
+    </div>
+
+    <div class="card">
+        <h3>🗺 Smart Itineraries</h3>
+        <p>Create optimized day-wise travel schedules and routes.</p>
+    </div>
+
+    <div class="card">
+        <h3>🏨 Hotel Finder</h3>
+        <p>Get accommodation recommendations tailored to your needs.</p>
+    </div>
+
+</div>
+
+<div class="chat-container">
+    <div id="root"></div>
+</div>
+
+<div class="footer">
+    Powered by IBM Granite & IBM watsonx Orchestrate
+</div>
+
+<script>
+window.wxOConfiguration = {
+    orchestrationID: "79d55a9e46354eab865a3fc8e5df0eb9_6c70f522-cac1-47cf-b83d-0a48421bed1f",
+    hostURL: "https://au-syd.watson-orchestrate.cloud.ibm.com",
+    rootElementID: "root",
+    deploymentPlatform: "ibmcloud",
+    crn: "crn:v1:bluemix:public:watsonx-orchestrate:au-syd:a/79d55a9e46354eab865a3fc8e5df0eb9:6c70f522-cac1-47cf-b83d-0a48421bed1f::",
+    chatOptions: {
+        agentId: "7fd2f894-0c97-46e1-b3e5-2901e161e81d"
+    }
+};
+
+setTimeout(function () {
+    const script = document.createElement('script');
+    script.src = `${window.wxOConfiguration.hostURL}/wxochat/wxoLoader.js?embed=true`;
+    script.addEventListener('load', function () {
+        wxoLoader.init();
+    });
+    document.head.appendChild(script);
+}, 0);
+</script>
+
+</body>
+</html>
